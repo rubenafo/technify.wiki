@@ -47,12 +47,16 @@ print (bitusd.data)
 ## Adding technical indicators
 Technify relies in the [ta-lib library](https://github.com/mrjbq7/ta-lib) so the algorithms provided are the ones described in their repository [documentation](https://github.com/mrjbq7/ta-lib#indicator-groups)
 
-### Overlap
-The overlap methods are intended to be plotted on top of the _ohlcv_ data.
 ```python
-from technify import Overlap
+from technify import indicators
 ```
-The default output column name can be overriden by means of the _saveas_ list parameter:
+The output columns can be added to the stock data using __append__:
+* the indicator _function name_
+* the column name to use as input (check the code in indicators.py for details)
+* map of parameters to overwrite (optional)
+* _saveas_ parameter to specify the name of the generated columns.   
+
+For example,
 
 ```python
 msft = Stock.fromQuandl("EOD/MSFT").append(ov.ema, "Open", timeperiod=40)   # stores the result as 'ema'
