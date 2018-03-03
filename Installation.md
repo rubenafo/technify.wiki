@@ -1,4 +1,3 @@
-## Installation
 
 The quickest way is to use pip, which will install all the dependencies (basically pandas and ta-lib wrappers):
 ```bash
