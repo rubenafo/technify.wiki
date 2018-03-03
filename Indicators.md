@@ -1,5 +1,9 @@
 The following list contains the available functions in Indicators module:
 
+```python
+from technify import indicators 
+```
+
 Function Name | Description | Default output colums
 --- | --- | ---
 bbands | Bollinger Bands | bbands_lb, bbands_mb, bbands_ub
