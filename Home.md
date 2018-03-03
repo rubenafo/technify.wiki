@@ -56,7 +56,7 @@ The output columns can be added to the stock data using __append__:
 * map of parameters to overwrite (optional)
 * _saveas_ parameter to specify the name of the generated columns.   
 
-For example,
+Example:
 
 ```python
 msft = Stock.fromQuandl("EOD/MSFT").append(ov.ema, "Open", timeperiod=40)   # stores the result as 'ema'
