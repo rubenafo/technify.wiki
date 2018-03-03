@@ -62,8 +62,7 @@ Example:
 msft = Stock.fromQuandl("EOD/MSFT").append(ov.ema, "Open", timeperiod=40)   # stores the result as 'ema'
 msft = Stock.fromQuandl("EOD/MSFT").append(ov.bbands, saveas=["low", "medium", "high"])  # custom Bollinger bands
 ```
-
-The following list describes the function name of the Overlap module:
+The following list contains the available functions in Indicators module:
 
 Function Name | Description | Default output colums
 --- | --- | ---
@@ -84,4 +83,34 @@ t3 |  Triple Exponential Moving Average (T3) | t3
 tema | Triple Exponential Moving Average | tema
 trima | Triangular Moving Average | trima
 wma | Weighted Moving Average | wma
+adx | Average Directional Movement Index | adx
+adxr | Average Directional Movement Index Rating | adxr
+apo | Absolute Price Oscillator | apo
+aroon | Aroon | aroon
+aroonosc | Aroon Oscillator | aroonsc
+bop | Balance Of Power | bop
+cci | Commodity Channel Index | cci
+com | Chande Momentum Oscillator | cmo
+dx | Directional Movement Index | dx
+macd | Moving Average Convergence/Divergence | macd
+macdext | MACD with controllable MA type | macdext
+macdfix | MACD Fix 12/26 | macdfix
+mfi | Money Flow Index | mfi
+minus_di | Minus Directional Indicator | minus_di
+minus_dm | Minus Directional Movement | minus_dm
+mom | Momentum | mom
+plus_di | Plus Directional Indicator | plus_di
+plus_dm | Plus Directional Movement | plus_dm
+ppo | Percentage Price Oscillator | ppo
+roc | Rate of change : ((price/prevPrice)-1)*100 | roc
+rocp | Rate of change Percentage | rocp
+rocr | Rate of change ratio: (price/prevPrice) | rocr
+rocr100 | Rate of change ratio 100 scale | rocr100
+rsi | Relative Strength Index | rsi
+stoch | Stochastic | stoch
+stochf | Stochastic Fast | stochf
+stochrsi | Stochastic Relative Strength Index | stochrsi
+trix | 1-day Rate-Of-Change (ROC) | trix
+ultosc | Ultimate Oscillator | ultosc
+willr | Williams' %R | willr
 ```
