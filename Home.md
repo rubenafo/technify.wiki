@@ -113,4 +113,15 @@ stochrsi | Stochastic Relative Strength Index | stochrsi
 trix | 1-day Rate-Of-Change (ROC) | trix
 ultosc | Ultimate Oscillator | ultosc
 willr | Williams' %R | willr
+ad | Chaikin A/D Line | ad
+adosc | Chaikin A/D Oscillator adosc
+OBV | On Balance Volume | obv
+atr | Average True Range | atr
+natr | Normalized Average True Range | natr
+trange | True Range | trange
+ht_dcperiod | Hilbert Transform - Dominant Cycle Period | ht_dcperiod
+ht_dcphase | Hilbert Transform - Dominant Cycle Phase | ht_dcphase
+ht_phasor | Hilbert Transform - Phasor Components | ht_phasor
+ht_sine | Hilbert Transform - SineWave | ht_sine
+ht_trendmode | Hilbert Transform - Trend vs Cycle Mode | ht_trendmode
 ```
