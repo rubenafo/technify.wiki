@@ -1,5 +1,3 @@
-## Loading data
-
 Technify accepts any json structure and does it best to convert it to a Pandas dataset:
 
 ```python
